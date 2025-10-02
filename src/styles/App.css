@@ -1,0 +1,13 @@
+.abd{
+  margin: 0px;
+}
+.flexmain{
+  display: flex;
+}
+.red{
+ color: red;
+    font-size: 12px;
+ }
+.add{
+    padding: 4px 26px;
+   }
